@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## [1.2.0]
+
+### Chore
+
+- Declare Meta Box in the `Requires Plugins` plugin header
+
+### Fix
+
+- PHP 8 deprecations
+
 ## [1.1.1]
 
 ### Fix
