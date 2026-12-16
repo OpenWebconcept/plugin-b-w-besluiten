@@ -4,7 +4,7 @@
  * Plugin Name:       Yard | B&W Besluiten
  * Plugin URI:        https://www.openwebconcept.nl/
  * Description:       Mayor and City Counsel Members decisions plug-in enables municipalities to create posts based on the public decisions taken during their weekly meetings.
- * Version:           1.1.1
+ * Version:           1.2.0
  * Requires Plugins:  meta-box
  * Author:            Yard | Digital Agency
  * Author URI:        https://www.yard.nl/
@@ -23,7 +23,7 @@ if (! defined('WPINC')) {
 
 define('BW_DIR', basename(__DIR__));
 define('BW_FILE', basename(__FILE__));
-define('BW_VERSION', '1.1.1');
+define('BW_VERSION', '1.2.0');
 
 /**
  * Manual loaded file: the autoloader.
